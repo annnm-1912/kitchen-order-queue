@@ -91,9 +91,13 @@ The simulator should ensure that:
 ## 9. Project Information
 
 | Item | Details |
+|---|---|
 | Project | Kitchen Order Queue Simulator |
 | Student ID | 525K0012 |
 | Assignment topic | Kitchen Order Queue |
 | Main concept | Resource contention and FIFO scheduling |
 | Main file | `kitchen_order_queue_simulator.html` |
 
+---
+
+*Created as an Operating Systems assignment on Resource Contention and Synchronization.*
